@@ -32,6 +32,6 @@ The example domain in `market/static/market/nawader-2026.xsd` must be replaced b
 
 ## GitHub Pages preview
 
-The repository now includes an interactive static demo at [https://abeer-alsafran-ku.github.io/](https://abeer-alsafran-ku.github.io/). The preview switches between buyer, seller, and owner views, supports English and Arabic, and simulates listings, fee calculation, sales, and receipts. It does not connect to Django, persist sales to a server, or send WhatsApp messages. Do not enter real civil IDs or phone numbers in this public preview.
+The repository now includes an interactive static demo at [https://abeer-alsafran-ku.github.io/nawader.github.io/](https://abeer-alsafran-ku.github.io/nawader.github.io/). The preview switches between buyer, seller, and owner views, supports English and Arabic, and simulates listings, fee calculation, sales, and receipts. It does not connect to Django, persist sales to a server, or send WhatsApp messages. Do not enter real civil IDs or phone numbers in this public preview.
 
 To publish it, open **Settings → Pages** and choose **GitHub Actions** as the source. The workflow in `.github/workflows/pages.yml` then deploys on pushes to `main`.
